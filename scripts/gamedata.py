@@ -11,7 +11,7 @@ APIS = ['DX7', 'DX8', 'DX9', 'DX10/11', 'DX12', 'Vulkan', 'OpenGL', 'HD3D']
 CHECKS = ['Scene depth', 'HUD and menus', 'Shadows', 'Lighting and reflections', 'Post-processing', 'Cutscenes']
 CHECK_VALUES = ['good', 'partial', 'bad']
 LAYOUTS = ['lr', 'rl', 'tb', 'lrl']
-FIELD_ORDER = ['name', 'api', 'source', 'status', 'install', 'iz3d_profile', 'link', 'notes', 'checks', 'shots', 'reports']
+FIELD_ORDER = ['name', 'api', 'source', 'status', 'status_text', 'install', 'iz3d_profile', 'host', 'tested', 'folder', 'link', 'notes', 'setup', 'checks', 'shots', 'reports']
 
 
 def slugify(name):

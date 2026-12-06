@@ -1,0 +1,14 @@
+name: 'The Legend of Zelda: Ocarina of Time Remake'
+api: Vulkan
+source: injector
+status: working
+install:
+- Stereo-Injector/Vulkan/64-bit
+host: Lichii (emulator), or the Triforce and Longshot native ports
+tested: Lichii build-316, Triforce 0.9.1, Longshot build of December 2026
+folder: Next to `lichii.exe`, `Triforce.exe` or `Longshot.exe`
+notes: 'In Lichii the proxy works with no extra steps. Close Lichii before replacing the files: the layer stays loaded until it exits. Triforce and Longshot load Vulkan from the Windows folder only, so they need a launch script: leave out `vulkan-1.dll` and start them with the scripts on the [Vulkan page](https://github.com/Stereopticon-Org/wiz3D/blob/main/wiki/API-Vulkan.md#ocarina-of-time-native-ports). DLSS works in both ports; use a fixed render resolution with it.'
+setup:
+- '**Lichii:** copy the contents of `Stereo-Injector/Vulkan/64-bit` next to `lichii.exe`.'
+- '**Triforce:** copy everything except `vulkan-1.dll` next to `Triforce.exe` and start it with `Triforce_3d.cmd` from the [Vulkan page](https://github.com/Stereopticon-Org/wiz3D/blob/main/wiki/API-Vulkan.md#triforce).'
+- '**Longshot:** copy everything except `vulkan-1.dll` into a `wiz3D` folder next to `Longshot.exe` and start it with `Longshot_3D.cmd` from the [Vulkan page](https://github.com/Stereopticon-Org/wiz3D/blob/main/wiki/API-Vulkan.md#longshot).'

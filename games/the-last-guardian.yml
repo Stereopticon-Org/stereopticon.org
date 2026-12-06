@@ -1,0 +1,10 @@
+name: The Last Guardian
+api: Vulkan
+source: injector
+status: working
+install:
+- Stereo-Injector/Vulkan/64-bit
+host: tlg_pc (PS4 port)
+tested: tlg_pc v2026.11.14, game 1.03 (CUSA03627)
+folder: '`tlg-windows-x86_64\out\`'
+notes: 'Replaces the port''s own `vulkan-1.dll`: keep a backup of it. FSR works.'

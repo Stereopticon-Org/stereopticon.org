@@ -1,0 +1,11 @@
+name: Mario Kart World
+api: Vulkan
+source: injector
+status: partial
+status_text: Working with issues
+install:
+- Stereo-Injector/Vulkan/64-bit
+host: Lichii (emulator)
+tested: Lichii build-316
+folder: Next to `lichii.exe`
+notes: 'The shadows under the vehicles are wrong. Close Lichii before replacing the files: the layer stays loaded until it exits.'

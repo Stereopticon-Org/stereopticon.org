@@ -1,0 +1,10 @@
+name: DOOM (2016)
+api: Vulkan
+source: injector
+status: working
+install:
+- Stereo-Injector/Vulkan/64-bit
+host: PC
+tested: Steam build of November 2026
+folder: Next to `DOOMx64vk.exe`
+notes: Set the graphics API to Vulkan. The game then runs `DOOMx64vk.exe`, so the files go next to that.

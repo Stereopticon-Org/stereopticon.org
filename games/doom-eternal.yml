@@ -1,0 +1,10 @@
+name: DOOM Eternal
+api: Vulkan
+source: injector
+status: working
+install:
+- Stereo-Injector/Vulkan/64-bit
+host: PC
+tested: Not recorded
+folder: Next to `DOOMEternalx64vk.exe`
+notes: Turn **Present From Compute** off in the video settings. DLSS works.

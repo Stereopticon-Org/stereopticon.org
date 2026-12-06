@@ -1,0 +1,10 @@
+name: No Man's Sky
+api: Vulkan
+source: injector
+status: working
+install:
+- Stereo-Injector/Vulkan/64-bit
+host: PC (Xbox app)
+tested: Xbox app package 7.16.0.0
+folder: Next to `NMS.exe`, in `Content\Binaries`
+notes: 'Replaces the game''s own `vulkan-1.dll`: keep a backup of it. A game update puts the game''s copy back and the game runs in 2D, so copy wiz3D''s again after updating. DLAA works.'

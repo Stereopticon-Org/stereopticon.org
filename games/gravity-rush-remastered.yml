@@ -1,0 +1,8 @@
+name: Gravity Rush Remastered
+api: Vulkan
+source: injector
+status: working
+install:
+- Stereo-Injector/Vulkan/64-bit
+host: shadPS4 (PS4 emulator)
+notes: Reported working by the community, not yet tested by the wiz3D team.

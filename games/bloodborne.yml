@@ -1,0 +1,10 @@
+name: Bloodborne
+api: Vulkan
+source: injector
+status: working
+install:
+- Stereo-Injector/Vulkan/64-bit
+host: 'bbport (PS4 port): Supermedo or the Jgamrot fork'
+tested: Supermedo 1.9.8.6, game 1.09 (CUSA03173)
+folder: '`bbport-windows\bin\`'
+notes: The files go in the `bin` folder the launcher starts the game from, not next to the launcher. DLSS and Frame Generation work, at full resolution per eye.

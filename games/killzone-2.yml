@@ -1,0 +1,14 @@
+name: Killzone 2
+api: Vulkan
+source: injector
+status: working
+install:
+- Stereo-Injector/Vulkan/64-bit
+host: RPCS3 (PS3 emulator)
+tested: RPCS3 0.0.43-20561
+folder: The folder that holds `rpcs3.exe`, without `vulkan-1.dll`
+notes: Runs in RPCS3 through a launch script, because RPCS3 refuses the proxy DLL. Close RPCS3 completely before replacing the files. RPCS3's own FSR output works.
+setup:
+- Copy the contents of `Stereo-Injector/Vulkan/64-bit` **except `vulkan-1.dll`** into the folder that holds `rpcs3.exe`. RPCS3 refuses the proxy DLL.
+- Start RPCS3 through the `rpcs3_3d.cmd` script on the [Vulkan page](https://github.com/Stereopticon-Org/wiz3D/blob/main/wiki/API-Vulkan.md#rpcs3). Started from `rpcs3.exe` on its own, games run in 2D.
+- In the game's custom configuration, leave RPCS3's own "3D Display" off.

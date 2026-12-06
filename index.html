@@ -74,6 +74,13 @@ p{margin:0}
 .btn-ghost{border-color:var(--line-strong);color:var(--fg);background:transparent}
 .btn-ghost:hover{background:var(--surface)}
 .btn-row{display:flex;flex-wrap:wrap;gap:12px}
+.nav-cta{display:inline-flex;align-items:center;gap:7px;height:36px;padding:0 14px;margin:0 6px;border-radius:8px;background:var(--accent);color:var(--accent-fg);font:500 14px/1 var(--font-sans);text-decoration:none;white-space:nowrap}
+.nav-cta:hover{filter:brightness(1.08)}
+.nav-cta svg{width:15px;height:15px;flex:none}
+@media (max-width:1240px){.nav-cta .long{display:none}}
+@media (max-width:520px){.nav-cta{width:36px;padding:0;margin:0 2px;justify-content:center}.nav-cta > span{display:none}}
+@media (max-width:440px){.nav-cta{display:none}}
+.mnav .panel a.mnav-cta{color:var(--accent);font-weight:600}
 
 /* hero */
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:56px;align-items:center;padding-block:88px 72px}
@@ -461,8 +468,9 @@ td .plan{color:var(--accent);font-weight:600}
       <a class="link" href="#outputs">3D outputs</a>
       <a class="link" href="#news">News</a>
       <a class="link" href="https://opencollective.com/stereopticon" target="_blank" rel="noopener">Support</a>
+      <a class="nav-cta" href="https://github.com/Stereopticon-Org/Stereopticon/releases/latest" target="_blank" rel="noopener" title="Download the Stereopticon launcher"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"></path></svg><span>Get<span class="long"> Stereopticon</span></span></a>
       <a class="icon-btn gh-link" href="https://github.com/Stereopticon-Org" aria-label="Stereopticon on GitHub"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path><path d="M9 18c-4.51 2-5-2-7-2"></path></svg></a>
-      <details class="mnav"><summary aria-label="Menu"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"></path></svg>Menu</summary><div class="panel"><a href="#projects">Projects</a><a href="#compatibility">Compatibility</a><a href="#apis">API support</a><a href="#fixes">Fix guide</a><a href="#outputs">3D outputs</a><a href="#news">News</a><a href="https://opencollective.com/stereopticon" target="_blank" rel="noopener">Support</a><a href="https://github.com/Stereopticon-Org">GitHub</a></div></details>
+      <details class="mnav"><summary aria-label="Menu"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"></path></svg>Menu</summary><div class="panel"><a class="mnav-cta" href="https://github.com/Stereopticon-Org/Stereopticon/releases/latest" target="_blank" rel="noopener">Get Stereopticon 1.0</a><a href="#projects">Projects</a><a href="#compatibility">Compatibility</a><a href="#apis">API support</a><a href="#fixes">Fix guide</a><a href="#outputs">3D outputs</a><a href="#news">News</a><a href="https://opencollective.com/stereopticon" target="_blank" rel="noopener">Support</a><a href="https://github.com/Stereopticon-Org">GitHub</a></div></details>
       <div class="search">
         <button class="icon-btn" id="search-btn" type="button" aria-label="Search games" aria-expanded="false" aria-controls="search-panel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg></button>
         <div class="search-panel" id="search-panel" hidden>
@@ -487,7 +495,8 @@ td .plan{color:var(--accent);font-weight:600}
         <h1>Open-source stereoscopic 3D, for every display.</h1>
         <p class="lede">Stereopticon is the home of three open projects that put PC games into real stereo 3D: a wrapper that renders each eye, a weaver for glasses-free screens, and a launcher that ties them together.</p>
         <div class="btn-row">
-          <a class="btn btn-primary" href="#projects">See the projects <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"></path></svg></a>
+          <a class="btn btn-primary" href="https://github.com/Stereopticon-Org/Stereopticon/releases/latest" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"></path></svg>Download Stereopticon 1.0</a>
+          <a class="btn btn-ghost" href="#projects">See the projects <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"></path></svg></a>
           <a class="btn btn-ghost" href="https://opencollective.com/stereopticon" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"></path></svg>Support the project</a>
         </div>
         <p class="license-line">wiz3D · LGPL-2.1 &nbsp;/&nbsp; Stereopticon · LGPL-2.1 &nbsp;/&nbsp; Stereo Loom · MIT</p>
@@ -566,7 +575,7 @@ td .plan{color:var(--accent);font-weight:600}
       <div class="visual wiz-visual">
         <p class="wiz-type">wiz3D</p>
         <p class="motto">We See 3D</p>
-        <ul class="api-chips" aria-label="Supported APIs"><li>DX7</li><li>DX8</li><li>DX9</li><li>DX10</li><li>DX11</li><li>HD3D</li><li>3D Vision</li><li>OpenGL Quad-Buffer Stereo</li></ul>
+        <ul class="api-chips" aria-label="Supported APIs"><li>DX7</li><li>DX8</li><li>DX9</li><li>DX10</li><li>DX11</li><li>Vulkan</li><li>HD3D</li><li>3D Vision</li><li>OpenGL Quad-Buffer Stereo</li></ul>
       </div>
       <div class="project-body">
         <span class="eyebrow">Wrapper · LGPL-2.1</span>
@@ -577,11 +586,11 @@ td .plan{color:var(--accent);font-weight:600}
           <p>It carries on the iZ3D driver lineage, rebuilt on the open iZ3D codebase. When a game needs help, fixes go into the engine first. Shader fixes are the last line of defence, and they live in the shared profile.</p>
         </div>
         <ul class="facts">
-          <li><span class="k">Graphics APIs</span><span class="v">DirectX 7 to 11 and OpenGL, with DX12 and Vulkan planned</span></li>
+          <li><span class="k">Graphics APIs</span><span class="v">DirectX 7 to 11, Vulkan and OpenGL, with DX12 planned</span></li>
           <li><span class="k">Stereo sources</span><span class="v">Its own injector, plus native HD3D, 3D Vision and OpenGL Quad-Buffer Stereo</span></li>
-          <li><span class="k">Platforms</span><span class="v">Windows, and Linux or Steam Deck through Proton</span></li>
+          <li><span class="k">Platforms</span><span class="v">Windows, and Linux or Steam Deck through Proton. Vulkan also covers emulators and PS4 ports</span></li>
           <li><span class="k">Fixes</span><span class="v">Engine profiles, then CRC-keyed shader patches</span></li>
-          <li><span class="k">Output modes</span><span class="v">13, from SBS and anaglyph to SR weave and 3D Vision glasses</span></li>
+          <li><span class="k">Output modes</span><span class="v">14, from SBS and anaglyph to SR weave, Zondision and 3D Vision glasses</span></li>
           <li><span class="k">Games listed</span><span class="v"><a href="#compatibility" style="color:var(--accent)">414 in the compatibility list</a></span></li>
         </ul>
         <div class="btn-row">
@@ -630,12 +639,13 @@ td .plan{color:var(--accent);font-weight:600}
         <h2 class="with-logo"><img class="h-logo" src="brand/stereopticon-icon-dark.svg" width="48" height="48" alt="">Stereopticon</h2>
         <p class="tag">One place to play your library in 3D.</p>
         <div class="copy">
-          <p>The Stereopticon app is a hub for stereo 3D gaming. It finds your games, sets up the right wrapper, mods, shaders and fixes for each one, and sends the output to whatever 3D display you own.</p>
-          <p>It is the friendly front end for wiz3D and Stereo Loom, so you can get a game running in depth without editing config files by hand.</p>
+          <p>The Stereopticon app is a hub for stereo 3D gaming. It finds the games you have installed from Steam, Epic Games, GOG, Ubisoft Connect, the Xbox app, EA, Battle.net and Rockstar, installs the right part of wiz3D next to each one, and sends the output to whatever 3D display you own.</p>
+          <p>It downloads wiz3D and keeps it up to date, opens Stereo Loom when a game needs it, and puts every file back when you uninstall. It also knows the emulators and PS4 ports that wiz3D’s Vulkan injector supports. For Windows 10 and 11, 64-bit.</p>
         </div>
-        <span class="status">In development</span>
+        <span class="status">Version 1.0 out now</span>
         <div class="btn-row">
-          <a class="btn btn-ghost gh-repo" data-repo="stereopticon" href="https://github.com/Stereopticon-Org/Stereopticon">Follow on GitHub</a>
+          <a class="btn btn-primary" href="https://github.com/Stereopticon-Org/Stereopticon/releases/latest" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"></path></svg>Download Stereopticon</a>
+          <a class="btn btn-ghost gh-repo" data-repo="stereopticon" href="https://github.com/Stereopticon-Org/Stereopticon">Source on GitHub</a>
         </div>
       </div>
     </div>
@@ -953,7 +963,7 @@ td .plan{color:var(--accent);font-weight:600}
 
     <section class="block">
       <h2>wiz3D output modes</h2>
-      <p class="sub">Choose one in <code>wiz3D_Config.xml</code> by name or number, for example <code>&lt;OutputMode Value="HalfSBS"/&gt;</code>. Every wrapper offers the same list from 0.5.0.</p>
+      <p class="sub">Choose one in <code>wiz3D_Config.xml</code> by name or number, for example <code>&lt;OutputMode Value="HalfSBS"/&gt;</code>. Every wrapper offers the same list from 0.5.0. The Vulkan injector outputs <code>SRWeave</code> or <code>HalfSBS</code> for now, and shows any other choice as Half SBS.</p>
       <div class="table-box">
         <table>
           <thead><tr><th scope="col">#</th><th scope="col">Name</th><th scope="col">What it does</th><th scope="col">For</th></tr></thead>
@@ -970,6 +980,7 @@ td .plan{color:var(--accent);font-weight:600}
             <tr><td class="mono">10</td><td><code>Mirror</code></td><td>Stereo mirror</td><td>Dual-display mirror rigs</td></tr>
             <tr><td class="mono">11</td><td><code>3DVisionGlasses</code></td><td>NVIDIA 3D Vision shutter glasses</td><td>3D Vision emitter, glasses and a 120 Hz panel, via <a href="https://github.com/oneup03/NV3D-Lib">NV3D-Lib</a> or <a href="https://github.com/oscardelatorre/VisionRestoration">3D Vision Restoration</a>. Falls back to Half SBS.</td></tr>
             <tr><td class="mono">12</td><td><code>Katanga</code></td><td>Stereo output via a shared DX11 texture</td><td>Viewing in <a href="https://github.com/bo3b/Katanga">Katanga</a>, for example in a VR headset</td></tr>
+            <tr><td class="mono">13</td><td><code>Zondision</code></td><td>Zondision glasses-free output</td><td>Zondision Zimo M1 and other Zondision displays</td></tr>
             <tr><td class="mono">0</td><td><code>iZ3D</code></td><td>Legacy iZ3D dual-panel</td><td>Original iZ3D monitors; others fall back to Half SBS</td></tr>
           </tbody>
         </table>
@@ -1044,10 +1055,11 @@ function md(s){
   h=h.replace(/&lt;br\s*\/?&gt;/gi,'<br>');
   h=h.replace(/&lt;sub&gt;|&lt;\/sub&gt;/gi,'');
   h=h.replace(/`([^`]+)`/g,'<code>$1</code>');
+  h=h.replace(/\*\*([^*]+)\*\*/g,'<b>$1</b>');
   h=h.replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g,'<a href="$2">$1</a>');
   return h;
 }
-function plain(s){return String(s||'').replace(/<br\s*\/?>/gi,' ').replace(/\[([^\]]+)\]\([^)]+\)/g,'$1').replace(/`/g,'');}
+function plain(s){return String(s||'').replace(/\*\*/g,'').replace(/<br\s*\/?>/gi,' ').replace(/\[([^\]]+)\]\([^)]+\)/g,'$1').replace(/`/g,'');}
 function count(list){var c={working:0,mostly:0,partial:0,broken:0,untested:0};list.forEach(function(g){c[g.status]++;});return c;}
 function bar(c,label){
   var total=ST_KEYS.reduce(function(a,k){return a+c[k];},0);
@@ -1086,8 +1098,8 @@ var APIS=[
  {name:'DirectX 9',sub:'d3d9.dll',state:'good',label:'Mostly working',how:'The full iZ3D profile set, shader fixes, ShaderHunter, laser sight and on-screen display.',pick:function(g){return g.api==='DX9'&&g.source==='injector';}},
  {name:'DirectX 10',sub:'d3d10.dll',state:'progress',label:'In progress',how:'Builds on the DX11 pipeline, but no per-game profiles work yet. DX10 titles are listed with DX11 below. Testing them is a big open task.',pick:null,cap:'Tested together with DX11'},
  {name:'DirectX 11',sub:'d3d11.dll · dxgi.dll',state:'good',label:'Mostly working',how:'Full COM-wrap pipeline with constant-buffer analysis, 37 engine features and per-game profiles.',pick:function(g){return g.api==='DX10/11'&&g.source==='injector';}},
- {name:'DirectX 12',sub:'dxgi.dll',state:'planned',label:'Planned',how:'In design. A ReShade add-on backend shared with Vulkan, aimed at Unity, Godot and custom engines that UEVR and REFramework don’t cover.',pick:null},
- {name:'Vulkan',sub:'vulkan-1.dll',state:'planned',label:'Planned',how:'Shares the DX12 backend, with its own loader and Vulkan layer manifest.',pick:null},
+ {name:'DirectX 12',sub:'dxgi.dll',state:'planned',label:'Planned',how:'In design. A ReShade add-on backend aimed at Unity, Godot and custom engines that UEVR and REFramework don’t cover.',pick:null},
+ {name:'Vulkan',sub:'vulkan-1.dll · Vulkan layer',state:'good',label:'Working',how:'New in 0.5. A Vulkan layer with a proxy loader, 64-bit only. Ray tracing, path tracing, DLSS and Frame Generation work in both eyes. Covers PC games, emulators (Cemu, Ryubing, Lichii, RPCS3, KytyPS5) and PS4 ports. Output is SR weave or Half SBS. Some hosts need a launch script instead of the proxy: see each game.',pick:function(g){return g.api==='Vulkan';}},
  {name:'OpenGL',sub:'opengl32.dll',state:'planned',label:'Planned',how:'Adding stereo to ordinary OpenGL games. Planned as a separate piece of work; today wiz3D only captures OpenGL games that already use Quad-Buffer Stereo.',pick:null},
  {name:'DirectX 1 to 6',sub:'ddraw.dll',state:'considering',label:'Considering',how:'Not started. One route to explore: dgVoodoo 2 already translates these APIs to Direct3D 11, where the DX11 injector could take over.',pick:null},
  {name:'3dfx Glide',sub:'glide*.dll',state:'considering',label:'Considering',how:'Not started. The same route could work through a Glide wrapper such as dgVoodoo 2 or nGlide.',pick:null},
@@ -1128,7 +1140,7 @@ function renderApis(){
 /* ---------- list + filters ---------- */
 var F={q:'',api:'all',src:'all',sort:'name',st:{working:true,mostly:true,partial:true,broken:true,untested:true}};
 function setupFilters(){
-  var apis=['DX7','DX8','DX9','DX10/11','OpenGL','HD3D'];
+  var apis=['DX7','DX8','DX9','DX10/11','Vulkan','OpenGL','HD3D'];
   document.getElementById('f-api').innerHTML='<option value="all">All</option>'+apis.map(function(a){return '<option>'+a+'</option>';}).join('');
   document.getElementById('f-src').innerHTML='<option value="all">All</option>'+Object.keys(SRC).map(function(k){return '<option value="'+k+'">'+SRC[k]+'</option>';}).join('');
   var c=count(GAMES);
@@ -1181,8 +1193,10 @@ function renderGame(slug){
   var folders=g.install.map(function(p){return '<code>'+esc(p)+'</code>';}).join(' or ');
   var steps=['Start the game once and set fullscreen at your display’s resolution and refresh rate.',
     'Download the latest wiz3D release.',
-    'Copy the <b>contents</b> of '+(folders||'the matching folder')+' into the folder that holds the game’s <code>.exe</code>.',
+    'Copy the <b>contents</b> of '+(folders||'the matching folder')+' into '+(g.folder?md(g.folder):'the folder that holds the game’s <code>.exe</code>')+'.',
     'Choose your output mode in <code>wiz3D_Config.xml</code>. See <a href="#outputs" style="color:var(--accent)">3D outputs</a>.'];
+  if(g.setup&&g.setup.length){steps.splice(2,1);Array.prototype.splice.apply(steps,[2,0].concat(g.setup.map(md)));}
+  if(g.api==='Vulkan'){steps[0]=g.host&&g.host.indexOf('PC')!==0?'Set up '+esc(g.host)+' and check the game runs in it.':'Start the game once and set fullscreen at your display’s resolution and refresh rate.';steps.splice(steps.length-1,0,'Don’t run the game as administrator: Vulkan ignores the layer in elevated programs and the game runs in 2D.');}
   if(g.source==='hd3d') steps.push('Start the game and turn on Stereoscopic 3D or HD3D in its settings if it doesn’t switch on by itself.');
   else if(g.source==='ogl-qb') steps.push('Turn on the game’s own stereo rendering first. The notes say how.');
   else steps.push('Start the game. Toggle stereo with <kbd>Numpad *</kbd>.');
@@ -1204,8 +1218,10 @@ function renderGame(slug){
         '<dt>Status</dt><dd>'+esc(g.status_text||ST[g.status].label)+'</dd>'+
         '<dt>API</dt><dd>'+esc(g.api)+'</dd>'+
         '<dt>Stereo</dt><dd>'+esc(SRC[g.source])+'</dd>'+
+        (g.host?'<dt>Runs on</dt><dd>'+esc(g.host)+'</dd>':'')+
+        (g.tested?'<dt>Tested on</dt><dd>'+md(g.tested)+'</dd>':'')+
         '<dt>Folder</dt><dd>'+(folders||'None listed')+'</dd>'+
-        (g.iz3d_profile===null?'':'<dt>iZ3D profile</dt><dd>'+(g.iz3d_profile?'Yes, from the original driver':'No')+'</dd>')+
+        (g.iz3d_profile==null?'':'<dt>iZ3D profile</dt><dd>'+(g.iz3d_profile?'Yes, from the original driver':'No')+'</dd>')+
         (g.link?'<dt>Project</dt><dd><a href="'+esc(g.link)+'" style="color:var(--accent)">Website</a></dd>':'')+'<dt>Reports</dt><dd>'+(reps.length?reps.length+(reps.length===1?' report':' reports'):'From the wiz3D test tables')+'</dd><dt>Data</dt><dd><a href="'+SITE_REPO+'/blob/main/games/'+g.slug+'.yml" style="color:var(--accent)">Edit on GitHub</a></dd></dl></section>'+
       '<section class="card"><h2>Stereo completeness</h2>'+bar(assessed?{working:passed,mostly:0,partial:CHECKS.length-passed,broken:0,untested:0}:{working:0,mostly:0,partial:0,broken:0,untested:0},'Completeness')+
         '<p class="muted" style="font-size:14px">'+(assessed?passed+' of '+CHECKS.length+' parts look right.':'Not assessed yet. Testers can mark each part when they report.')+'</p>'+

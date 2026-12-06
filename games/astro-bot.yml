@@ -1,0 +1,10 @@
+name: Astro Bot
+api: Vulkan
+source: injector
+status: working
+install:
+- Stereo-Injector/Vulkan/64-bit
+host: AstroHybrid (native port)
+tested: AstroHybrid 1.2.33, game 01.019 (PPSA21567)
+folder: '`AstroBotPC\Build\RunHybrid\`'
+notes: 'Needs a Windows page file that can grow to 32 GB or more: level loads use about 60 GB of committed memory. Tested with the "Faster" lighting executables. DLSS and Frame Generation (4x) work.'

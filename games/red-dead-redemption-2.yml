@@ -1,0 +1,10 @@
+name: Red Dead Redemption 2
+api: Vulkan
+source: injector
+status: working
+install:
+- Stereo-Injector/Vulkan/64-bit
+host: PC
+tested: '`RDR2.exe` 1.0.1491.50'
+folder: Next to `RDR2.exe`
+notes: Set the graphics API to Vulkan in the game's settings. DLSS works. The game folder is usually read-only, so the log goes to `%LOCALAPPDATA%\wiz3D\` and your hotkey tuning is not saved.

@@ -1,0 +1,10 @@
+name: 'Uncharted: The Nathan Drake Collection'
+api: Vulkan
+source: injector
+status: working
+install:
+- Stereo-Injector/Vulkan/64-bit
+host: uncharted-windows (PS4 port)
+tested: Build of 16 November 2026
+folder: '`uncharted-windows\bin\`'
+notes: FSR works (FSR 4 anti-aliasing and FSR 1).

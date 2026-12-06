@@ -1,0 +1,14 @@
+name: Demon's Souls
+api: Vulkan
+source: injector
+status: working
+install:
+- Stereo-Injector/Vulkan/64-bit
+host: KytyPS5 (PS5 emulator, chenxiao07 fork)
+tested: KytyPS5 v20261102, game 1.07 (PPSA01341)
+folder: '`<KytyPS5>\wiz3D\`, without `vulkan-1.dll`'
+notes: Needs the environment lines in `launch.json` and a one-off 3D shader precompile, both on the [Vulkan page](https://github.com/Stereopticon-Org/wiz3D/blob/main/wiki/API-Vulkan.md#demons-souls-kytyps5). Without the precompile the game stutters while it builds each 3D shader. A full precompile takes hours; run it again after every KytyPS5 update and every wiz3D release. An emulator update resets `launch.json`, so keep a copy. DLSS and Frame Generation work; frame generation is off in menus.
+setup:
+- Copy the contents of `Stereo-Injector/Vulkan/64-bit` **except `vulkan-1.dll`** into `<KytyPS5>\wiz3D\`.
+- Add the `VK_ADD_LAYER_PATH`, `VK_LOADER_LAYERS_ENABLE`, `KYTY_PIPELINE_BINARIES` and `KYTY_MODULE_STORE` lines to `launch.json`, as on the [Vulkan page](https://github.com/Stereopticon-Org/wiz3D/blob/main/wiki/API-Vulkan.md#demons-souls-kytyps5).
+- Run `precompile-3d.cmd` from the same page once, until it says "ready to play".

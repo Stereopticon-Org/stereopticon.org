@@ -1,0 +1,10 @@
+name: 'The Legend of Zelda: Breath of the Wild'
+api: Vulkan
+source: injector
+status: working
+install:
+- Stereo-Injector/Vulkan/64-bit
+host: Cemu (Wii U emulator)
+tested: Cemu 1.22.7
+folder: Next to `Cemu.exe`
+notes: Set the graphics API to Vulkan in Cemu's general settings. Don't set "Run as administrator" on `Cemu.exe`.

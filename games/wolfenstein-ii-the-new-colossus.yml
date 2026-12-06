@@ -1,0 +1,11 @@
+name: 'Wolfenstein II: The New Colossus'
+api: Vulkan
+source: injector
+status: mostly
+status_text: Working, SR weave only
+install:
+- Stereo-Injector/Vulkan/64-bit
+host: PC (Xbox app)
+tested: Xbox app package 1.5.0.0
+folder: Next to `NewColossus_x64vk.exe`, in the `Content` folder
+notes: 'SR weave only: set `OutputMode` to `SRWeave`. The game presents from a compute queue from its 3D menu on, so Half SBS shows only the left eye and the on-screen display is not drawn.'

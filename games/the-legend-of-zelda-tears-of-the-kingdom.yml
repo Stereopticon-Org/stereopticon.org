@@ -1,0 +1,10 @@
+name: 'The Legend of Zelda: Tears of the Kingdom'
+api: Vulkan
+source: injector
+status: working
+install:
+- Stereo-Injector/Vulkan/64-bit
+host: Ryubing or Ryujinx (Switch emulator)
+tested: Ryubing 1.3.3
+folder: Next to `Ryujinx.exe`
+notes: No extra steps.

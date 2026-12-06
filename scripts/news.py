@@ -144,7 +144,8 @@ def fetch_releases(site_dir):
             print('warning: could not fetch releases for %s: %s' % (repo, e))
             continue
         for r in releases:
-            if r.get('draft'):
+            # drafts and rolling nightly builds are not news
+            if r.get('draft') or 'nightly' in (r.get('tag_name') or '').lower():
                 continue
             body = _house_style(_localise_images(r.get('body_html') or '', img_dir))
             title = _house_style((r.get('name') or '').strip() or '%s %s' % (project, r['tag_name']))

@@ -1,0 +1,11 @@
+name: inFAMOUS Second Son
+api: Vulkan
+source: injector
+status: working
+status_text: Working with FSR
+install:
+- Stereo-Injector/Vulkan/64-bit
+host: inFAMOUS port (PS4 port)
+tested: v2026.10.28
+folder: '`infamous-windows-x86_64\out\`'
+notes: 'Use FSR: with the DLSS upscaler there is no stereo. Replaces the port''s own `vulkan-1.dll`: keep a backup of it.'

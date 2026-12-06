@@ -1,0 +1,10 @@
+name: Gran Turismo Sport
+api: Vulkan
+source: injector
+status: working
+install:
+- Stereo-Injector/Vulkan/64-bit
+host: RyGT (PS4 port)
+tested: RyGT prerelease of 29 October 2026, game 1.69
+folder: Next to `GTSport.exe`
+notes: DLSS runs per eye. A right-eye shimmer with DLSS was reported and its fix has not been re-tested. Frame Generation has not been tried.

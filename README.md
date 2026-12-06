@@ -50,6 +50,17 @@ reports:                 # added automatically from approved test reports
   notes: Crosshair sits at screen depth.
 ```
 
+Optional fields, used mostly by Vulkan games that run through an emulator or a port:
+
+```yaml
+status_text: Working with FSR       # replaces the status label on the game page
+host: bbport (PS4 port)             # what the game runs on
+tested: Supermedo 1.9.8.6           # version the result was accepted on
+folder: '`bbport-windows\bin\`'     # where the files go, if not next to the game's .exe
+setup:                              # replaces the "copy the files" install step
+- Copy everything except `vulkan-1.dll` into ...
+```
+
 `notes` is the maintained summary that shows at the top of the game page. Reporters' own words stay under `reports`, so a single report never overwrites the summary.
 
 ## How a test report reaches the site

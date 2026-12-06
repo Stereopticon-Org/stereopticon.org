@@ -1,0 +1,10 @@
+name: Shadow of the Colossus
+api: Vulkan
+source: injector
+status: working
+install:
+- Stereo-Injector/Vulkan/64-bit
+host: ShadowOfTheColossus-PC (PS4 port)
+tested: SotC-PC 0.75
+folder: '`SotC-PC\bin\`'
+notes: Turn the **atmospheric fog** effect off in the launcher's Effects settings. DLSS and Frame Generation work.

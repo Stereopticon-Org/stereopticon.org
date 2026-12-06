@@ -1,0 +1,8 @@
+name: 'DOOM: The Dark Ages'
+api: Vulkan
+source: injector
+status: broken
+install:
+- Stereo-Injector/Vulkan/64-bit
+host: PC
+notes: Hangs with the wiz3D layer and has no profile yet.

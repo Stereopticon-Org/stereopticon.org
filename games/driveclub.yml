@@ -1,0 +1,10 @@
+name: DriveClub
+api: Vulkan
+source: injector
+status: working
+install:
+- Stereo-Injector/Vulkan/64-bit
+host: driveclub-recomp (PS4 port)
+tested: driveclub-recomp 0.2.5
+folder: '`driveclub-recomp\runtime\`'
+notes: DLAA works.
